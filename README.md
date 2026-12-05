@@ -27,43 +27,102 @@
 
 <table>
 <tr><td width="170"><b>Languages</b></td><td>
-<a href="https://www.java.com"><img src="https://skillicons.dev/icons?i=java&theme=dark" height="40" alt="java"/></a> <a href="https://www.python.org"><img src="https://skillicons.dev/icons?i=python&theme=dark" height="40" alt="python"/></a> <a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" height="40" alt="js"/></a> <a href="https://www.typescriptlang.org"><img src="https://skillicons.dev/icons?i=ts&theme=dark" height="40" alt="ts"/></a> <a href="https://learn.microsoft.com/dotnet/csharp/"><img src="https://skillicons.dev/icons?i=cs&theme=dark" height="40" alt="cs"/></a> <a href="https://www.php.net"><img src="https://skillicons.dev/icons?i=php&theme=dark" height="40" alt="php"/></a> <a href="https://developer.mozilla.org/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html&theme=dark" height="40" alt="html"/></a> <a href="https://developer.mozilla.org/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css&theme=dark" height="40" alt="css"/></a> <a href="https://sass-lang.com"><img src="https://skillicons.dev/icons?i=sass&theme=dark" height="40" alt="sass"/></a><br/>
+<a href="https://www.java.com"><img src="assets/stack/java.svg" width="44" alt="Java" title="Java"/></a>
+<a href="https://www.python.org"><img src="assets/stack/python.svg" width="44" alt="Python" title="Python"/></a>
+<a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="assets/stack/js.svg" width="44" alt="JavaScript" title="JavaScript"/></a>
+<a href="https://www.typescriptlang.org"><img src="assets/stack/ts.svg" width="44" alt="TypeScript" title="TypeScript"/></a>
+<a href="https://learn.microsoft.com/dotnet/csharp/"><img src="assets/stack/cs.svg" width="44" alt="C#" title="C#"/></a>
+<a href="https://isocpp.org"><img src="assets/stack/cpp.svg" width="44" alt="C++" title="C++"/></a>
+<a href="https://www.rust-lang.org"><img src="assets/stack/rust.svg" width="44" alt="Rust" title="Rust"/></a>
+<a href="https://www.php.net"><img src="assets/stack/php.svg" width="44" alt="PHP" title="PHP"/></a>
+<a href="https://developer.mozilla.org/docs/Web/HTML"><img src="assets/stack/html.svg" width="44" alt="HTML" title="HTML"/></a>
+<a href="https://developer.mozilla.org/docs/Web/CSS"><img src="assets/stack/css.svg" width="44" alt="CSS" title="CSS"/></a>
+<a href="https://sass-lang.com"><img src="assets/stack/sass.svg" width="44" alt="Sass" title="Sass"/></a>
+<a href="https://www.mathworks.com/products/matlab.html"><img src="assets/stack/matlab.svg" width="44" alt="MATLAB" title="MATLAB"/></a>
+<a href="https://learn.microsoft.com/powershell/"><img src="assets/stack/powershell.svg" width="44" alt="PowerShell" title="PowerShell"/></a>
+<a href="https://www.gnu.org/software/bash/"><img src="assets/stack/bash.svg" width="44" alt="Bash" title="Bash"/></a>
 </td></tr>
 <tr><td width="170"><b>Frontend</b></td><td>
-<a href="https://vuejs.org"><img src="https://skillicons.dev/icons?i=vue&theme=dark" height="40" alt="vue"/></a> <a href="https://nuxt.com"><img src="https://skillicons.dev/icons?i=nuxtjs&theme=dark" height="40" alt="nuxtjs"/></a> <a href="https://angular.dev"><img src="https://skillicons.dev/icons?i=angular&theme=dark" height="40" alt="angular"/></a> <a href="https://react.dev"><img src="https://skillicons.dev/icons?i=react&theme=dark" height="40" alt="react"/></a> <a href="https://remix.run"><img src="https://skillicons.dev/icons?i=remix&theme=dark" height="40" alt="remix"/></a> <a href="https://tailwindcss.com"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" height="40" alt="tailwind"/></a> <a href="https://threejs.org"><img src="https://skillicons.dev/icons?i=threejs&theme=dark" height="40" alt="threejs"/></a> <a href="https://vite.dev"><img src="https://skillicons.dev/icons?i=vite&theme=dark" height="40" alt="vite"/></a><br/>
-<a href="https://pinia.vuejs.org"><img src="https://img.shields.io/badge/Pinia-282828?style=flat-square&logo=vuedotjs&logoColor=4FC08D" alt="Pinia"/></a>
-<a href="https://vue-i18n.intlify.dev"><img src="https://img.shields.io/badge/Vue_i18n-282828?style=flat-square&logo=vuedotjs&logoColor=4FC08D" alt="Vue_i18n"/></a>
-<a href="https://content.nuxt.com"><img src="https://img.shields.io/badge/Nuxt_Content-282828?style=flat-square&logo=nuxt&logoColor=00DC82" alt="Nuxt_Content"/></a>
-<a href="https://material.angular.dev"><img src="https://img.shields.io/badge/Angular_Material-282828?style=flat-square&logo=angular&logoColor=DD0031" alt="Angular_Material"/></a>
-<a href="https://rxjs.dev"><img src="https://img.shields.io/badge/RxJS-282828?style=flat-square&logo=reactivex&logoColor=B7178C" alt="RxJS"/></a>
-<a href="https://swiperjs.com"><img src="https://img.shields.io/badge/Swiper-282828?style=flat-square&logo=swiper&logoColor=6332F6" alt="Swiper"/></a>
-<a href="https://postcss.org"><img src="https://img.shields.io/badge/PostCSS-282828?style=flat-square&logo=postcss&logoColor=DD3A0A" alt="PostCSS"/></a>
+<a href="https://vuejs.org"><img src="assets/stack/vue.svg" width="44" alt="Vue" title="Vue"/></a>
+<a href="https://nuxt.com"><img src="assets/stack/nuxt.svg" width="44" alt="Nuxt" title="Nuxt"/></a>
+<a href="https://angular.dev"><img src="assets/stack/angular.svg" width="44" alt="Angular" title="Angular"/></a>
+<a href="https://react.dev"><img src="assets/stack/react.svg" width="44" alt="React" title="React"/></a>
+<a href="https://remix.run"><img src="assets/stack/remix.svg" width="44" alt="Remix" title="Remix"/></a>
+<a href="https://tailwindcss.com"><img src="assets/stack/tailwind.svg" width="44" alt="Tailwind CSS" title="Tailwind CSS"/></a>
+<a href="https://threejs.org"><img src="assets/stack/threejs.svg" width="44" alt="Three.js" title="Three.js"/></a>
+<a href="https://vite.dev"><img src="assets/stack/vite.svg" width="44" alt="Vite" title="Vite"/></a>
+<a href="https://pinia.vuejs.org"><img src="assets/stack/pinia.svg" width="44" alt="Pinia" title="Pinia"/></a>
+<a href="https://rxjs.dev"><img src="assets/stack/rxjs.svg" width="44" alt="RxJS" title="RxJS"/></a>
+<a href="https://swiperjs.com"><img src="assets/stack/swiper.svg" width="44" alt="Swiper" title="Swiper"/></a>
+<a href="https://postcss.org"><img src="assets/stack/postcss.svg" width="44" alt="PostCSS" title="PostCSS"/></a>
 </td></tr>
 <tr><td width="170"><b>Backend &amp; Data</b></td><td>
-<a href="https://nodejs.org"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" height="40" alt="nodejs"/></a> <a href="https://dotnet.microsoft.com"><img src="https://skillicons.dev/icons?i=dotnet&theme=dark" height="40" alt="dotnet"/></a> <a href="https://httpd.apache.org"><img src="https://skillicons.dev/icons?i=apache&theme=dark" height="40" alt="apache"/></a> <a href="https://www.mysql.com"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="40" alt="mysql"/></a> <a href="https://www.sqlite.org"><img src="https://skillicons.dev/icons?i=sqlite&theme=dark" height="40" alt="sqlite"/></a><br/>
-<a href="https://learn.microsoft.com/dotnet/desktop/wpf/"><img src="https://img.shields.io/badge/WPF_(MVVM)-282828?style=flat-square&logo=dotnet&logoColor=512BD4" alt="WPF_(MVVM)"/></a>
-<a href="https://getcomposer.org"><img src="https://img.shields.io/badge/Composer-282828?style=flat-square&logo=composer&logoColor=885630" alt="Composer"/></a>
-<a href="https://www.oracle.com/database/sqldeveloper/"><img src="https://img.shields.io/badge/Oracle_SQL_Developer-282828?style=flat-square&logo=oracle&logoColor=F80000" alt="Oracle_SQL_Developer"/></a>
-<a href="https://github.com/typicode/json-server"><img src="https://img.shields.io/badge/json--server-282828?style=flat-square&logo=json&logoColor=FFFFFF" alt="json--server"/></a>
+<a href="https://nodejs.org"><img src="assets/stack/nodejs.svg" width="44" alt="Node.js" title="Node.js"/></a>
+<a href="https://learn.microsoft.com/dotnet/desktop/wpf/"><img src="assets/stack/dotnet.svg" width="44" alt=".NET / WPF (MVVM)" title=".NET / WPF (MVVM)"/></a>
+<a href="https://httpd.apache.org"><img src="assets/stack/apache.svg" width="44" alt="Apache HTTP Server" title="Apache HTTP Server"/></a>
+<a href="https://getcomposer.org"><img src="assets/stack/composer.svg" width="44" alt="Composer" title="Composer"/></a>
+<a href="https://www.mysql.com"><img src="assets/stack/mysql.svg" width="44" alt="MySQL" title="MySQL"/></a>
+<a href="https://www.postgresql.org"><img src="assets/stack/postgresql.svg" width="44" alt="PostgreSQL" title="PostgreSQL"/></a>
+<a href="https://www.sqlite.org"><img src="assets/stack/sqlite.svg" width="44" alt="SQLite" title="SQLite"/></a>
+<a href="https://www.microsoft.com/sql-server"><img src="assets/stack/sqlserver.svg" width="44" alt="Microsoft SQL Server" title="Microsoft SQL Server"/></a>
+<a href="https://www.oracle.com/database/sqldeveloper/"><img src="assets/stack/oracle.svg" width="44" alt="Oracle SQL Developer" title="Oracle SQL Developer"/></a>
+<a href="https://www.docker.com"><img src="assets/stack/docker.svg" width="44" alt="Docker" title="Docker"/></a>
+<a href="https://kafka.apache.org"><img src="assets/stack/kafka.svg" width="44" alt="Apache Kafka" title="Apache Kafka"/></a>
 </td></tr>
 <tr><td width="170"><b>Testing &amp; Quality</b></td><td>
-<a href="https://eslint.org"><img src="https://skillicons.dev/icons?i=eslint&theme=dark" height="40" alt="eslint"/></a> <a href="https://prettier.io"><img src="https://skillicons.dev/icons?i=prettier&theme=dark" height="40" alt="prettier"/></a><br/>
-<a href="https://junit.org/junit5/"><img src="https://img.shields.io/badge/JUnit_5-282828?style=flat-square&logo=junit5&logoColor=25A162" alt="JUnit_5"/></a>
-<a href="https://jasmine.github.io"><img src="https://img.shields.io/badge/Jasmine-282828?style=flat-square&logo=jasmine&logoColor=8A4182" alt="Jasmine"/></a>
-<a href="https://karma-runner.github.io"><img src="https://img.shields.io/badge/Karma-282828?style=flat-square&logo=karma&logoColor=56C5A8" alt="Karma"/></a>
-<a href="https://playwright.dev"><img src="https://img.shields.io/badge/Playwright-282828?style=flat-square&logo=playwright&logoColor=2EAD33" alt="Playwright"/></a>
-<a href="https://pptr.dev"><img src="https://img.shields.io/badge/Puppeteer-282828?style=flat-square&logo=puppeteer&logoColor=40B5A4" alt="Puppeteer"/></a>
-<a href="https://stylelint.io"><img src="https://img.shields.io/badge/Stylelint-282828?style=flat-square&logo=stylelint&logoColor=FFFFFF" alt="Stylelint"/></a>
-<a href="https://typicode.github.io/husky/"><img src="https://img.shields.io/badge/Husky-282828?style=flat-square&logo=git&logoColor=F05032" alt="Husky"/></a>
-<a href="https://commitlint.js.org"><img src="https://img.shields.io/badge/Commitlint-282828?style=flat-square&logo=commitlint&logoColor=FFFFFF" alt="Commitlint"/></a>
+<a href="https://junit.org/junit5/"><img src="assets/stack/junit.svg" width="44" alt="JUnit 5" title="JUnit 5"/></a>
+<a href="https://jasmine.github.io"><img src="assets/stack/jasmine.svg" width="44" alt="Jasmine" title="Jasmine"/></a>
+<a href="https://karma-runner.github.io"><img src="assets/stack/karma.svg" width="44" alt="Karma" title="Karma"/></a>
+<a href="https://playwright.dev"><img src="assets/stack/playwright.svg" width="44" alt="Playwright" title="Playwright"/></a>
+<a href="https://pptr.dev"><img src="assets/stack/puppeteer.svg" width="44" alt="Puppeteer" title="Puppeteer"/></a>
+<a href="https://eslint.org"><img src="assets/stack/eslint.svg" width="44" alt="ESLint" title="ESLint"/></a>
+<a href="https://prettier.io"><img src="assets/stack/prettier.svg" width="44" alt="Prettier" title="Prettier"/></a>
+<a href="https://stylelint.io"><img src="assets/stack/stylelint.svg" width="44" alt="Stylelint" title="Stylelint"/></a>
+<a href="https://typicode.github.io/husky/"><img src="assets/stack/husky.svg" width="44" alt="Husky" title="Husky"/></a>
+<a href="https://commitlint.js.org"><img src="assets/stack/commitlint.svg" width="44" alt="Commitlint" title="Commitlint"/></a>
 </td></tr>
-<tr><td width="170"><b>Systems &amp; Tools</b></td><td>
-<a href="https://git-scm.com"><img src="https://skillicons.dev/icons?i=git&theme=dark" height="40" alt="git"/></a> <a href="https://github.com"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="40" alt="github"/></a> <a href="https://www.linux.org"><img src="https://skillicons.dev/icons?i=linux&theme=dark" height="40" alt="linux"/></a> <a href="https://www.gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash&theme=dark" height="40" alt="bash"/></a> <a href="https://code.visualstudio.com"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="40" alt="vscode"/></a> <a href="https://visualstudio.microsoft.com"><img src="https://skillicons.dev/icons?i=visualstudio&theme=dark" height="40" alt="visualstudio"/></a> <a href="https://www.npmjs.com"><img src="https://skillicons.dev/icons?i=npm&theme=dark" height="40" alt="npm"/></a><br/>
+<tr><td width="170"><b>IDEs &amp; Tools</b></td><td>
+<a href="https://git-scm.com"><img src="assets/stack/git.svg" width="44" alt="Git" title="Git"/></a>
+<a href="https://github.com"><img src="assets/stack/github.svg" width="44" alt="GitHub" title="GitHub"/></a>
+<a href="https://code.visualstudio.com"><img src="assets/stack/vscode.svg" width="44" alt="VS Code" title="VS Code"/></a>
+<a href="https://visualstudio.microsoft.com"><img src="assets/stack/visualstudio.svg" width="44" alt="Visual Studio" title="Visual Studio"/></a>
+<a href="https://developer.android.com/studio"><img src="assets/stack/androidstudio.svg" width="44" alt="Android Studio" title="Android Studio"/></a>
+<a href="https://eclipseide.org"><img src="assets/stack/eclipse.svg" width="44" alt="Eclipse" title="Eclipse"/></a>
+<a href="https://www.postman.com"><img src="assets/stack/postman.svg" width="44" alt="Postman" title="Postman"/></a>
+<a href="https://notepad-plus-plus.org"><img src="assets/stack/notepadpp.svg" width="44" alt="Notepad++" title="Notepad++"/></a>
+<a href="https://cmake.org"><img src="assets/stack/cmake.svg" width="44" alt="CMake" title="CMake"/></a>
+<a href="https://www.npmjs.com"><img src="assets/stack/npm.svg" width="44" alt="npm" title="npm"/></a>
+<a href="https://filezilla-project.org"><img src="assets/stack/filezilla.svg" width="44" alt="FileZilla" title="FileZilla"/></a>
+<a href="https://www.microsoft.com/windows"><img src="assets/stack/windows.svg" width="44" alt="Windows" title="Windows"/></a>
+<a href="https://learn.microsoft.com/windows/wsl/"><img src="assets/stack/linux.svg" width="44" alt="Linux / WSL" title="Linux / WSL"/></a>
+<a href="https://www.kali.org"><img src="assets/stack/kali.svg" width="44" alt="Kali Linux" title="Kali Linux"/></a>
+<a href="https://obsidian.md"><img src="assets/stack/obsidian.svg" width="44" alt="Obsidian" title="Obsidian"/></a>
+<a href="https://www.notion.so"><img src="assets/stack/notion.svg" width="44" alt="Notion" title="Notion"/></a>
 </td></tr>
-<tr><td width="170"><b>3D, Games &amp; Media</b></td><td>
-<a href="https://www.blender.org"><img src="https://skillicons.dev/icons?i=blender&theme=dark" height="40" alt="blender"/></a> <a href="https://godotengine.org"><img src="https://skillicons.dev/icons?i=godot&theme=dark" height="40" alt="godot"/></a> <a href="https://www.adobe.com/products/aftereffects.html"><img src="https://skillicons.dev/icons?i=ae&theme=dark" height="40" alt="ae"/></a><br/>
-<a href="https://www.vegascreativesoftware.com/vegas-pro/"><img src="https://img.shields.io/badge/Vegas_Pro-282828?style=flat-square&logo=magix&logoColor=FFFFFF" alt="Vegas_Pro"/></a>
-<a href="https://www.adobe.com/products/media-encoder.html"><img src="https://img.shields.io/badge/Adobe_Media_Encoder-282828?style=flat-square&logo=adobe&logoColor=9999FF" alt="Adobe_Media_Encoder"/></a>
+<tr><td width="170"><b>GIS &amp; CAD</b></td><td>
+<a href="https://qgis.org"><img src="assets/stack/qgis.svg" width="44" alt="QGIS" title="QGIS"/></a>
+<a href="https://geoserver.org"><img src="assets/stack/geoserver.svg" width="44" alt="GeoServer" title="GeoServer"/></a>
+<a href="https://www.autodesk.com/products/autocad/"><img src="assets/stack/autocad.svg" width="44" alt="AutoCAD" title="AutoCAD"/></a>
+<a href="https://www.sketchup.com"><img src="assets/stack/sketchup.svg" width="44" alt="SketchUp" title="SketchUp"/></a>
+</td></tr>
+<tr><td width="170"><b>3D &amp; Game Dev</b></td><td>
+<a href="https://www.blender.org"><img src="assets/stack/blender.svg" width="44" alt="Blender" title="Blender"/></a>
+<a href="https://www.maxon.net/cinema-4d"><img src="assets/stack/cinema4d.svg" width="44" alt="Cinema 4D" title="Cinema 4D"/></a>
+<a href="https://unity.com"><img src="assets/stack/unity.svg" width="44" alt="Unity" title="Unity"/></a>
+<a href="https://godotengine.org"><img src="assets/stack/godot.svg" width="44" alt="Godot" title="Godot"/></a>
+<a href="https://www.aseprite.org"><img src="assets/stack/aseprite.svg" width="44" alt="Aseprite" title="Aseprite"/></a>
+<a href="https://www.live2d.com"><img src="assets/stack/live2d.svg" width="44" alt="Live2D Cubism" title="Live2D Cubism"/></a>
+<a href="https://ultimaker.com/software/ultimaker-cura/"><img src="assets/stack/cura.svg" width="44" alt="UltiMaker Cura" title="UltiMaker Cura"/></a>
+</td></tr>
+<tr><td width="170"><b>Video, 2D &amp; Audio</b></td><td>
+<a href="https://www.adobe.com/products/aftereffects.html"><img src="assets/stack/aftereffects.svg" width="44" alt="After Effects" title="After Effects"/></a>
+<a href="https://www.adobe.com/products/media-encoder.html"><img src="assets/stack/mediaencoder.svg" width="44" alt="Adobe Media Encoder" title="Adobe Media Encoder"/></a>
+<a href="https://www.vegascreativesoftware.com/vegas-pro/"><img src="assets/stack/vegas.svg" width="44" alt="VEGAS Pro" title="VEGAS Pro"/></a>
+<a href="https://obsproject.com"><img src="assets/stack/obs.svg" width="44" alt="OBS Studio" title="OBS Studio"/></a>
+<a href="https://krita.org"><img src="assets/stack/krita.svg" width="44" alt="Krita" title="Krita"/></a>
+<a href="https://www.image-line.com"><img src="assets/stack/flstudio.svg" width="44" alt="FL Studio" title="FL Studio"/></a>
+<a href="https://www.reaper.fm"><img src="assets/stack/reaper.svg" width="44" alt="REAPER" title="REAPER"/></a>
+<a href="https://www.audacityteam.org"><img src="assets/stack/audacity.svg" width="44" alt="Audacity" title="Audacity"/></a>
 </td></tr>
 </table>
 
