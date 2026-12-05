@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90">
-<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#fabd2f" stop-opacity="0"/><stop offset=".5" stop-color="#fabd2f"/><stop offset="1" stop-color="#fabd2f" stop-opacity="0"/></linearGradient></defs>
-<rect x="0" y="10" width="1200" height="2" fill="url(#g)"/>
-<text x="600" y="56" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#ebdbb2">Thanks for stopping by</text>
-<text x="600" y="82" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#a89984">¡Gracias por pasarte!</text>
-</svg>
