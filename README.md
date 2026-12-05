@@ -12,18 +12,18 @@
 
 </div>
 
-<p align="center"><a><img src="assets/divider.svg" width="100%"/></a></p>
-<h2><a><img src="assets/icons/user.svg" width="24" align="top"/></a>&nbsp; About me</h2>
+<p align="center"><picture><img src="assets/divider.svg" width="100%"/></picture></p>
+<h2><picture><img src="assets/icons/user.svg" width="24" align="top"/></picture>&nbsp; About me</h2>
 
 <table>
-<tr><td><a><img src="assets/icons/book-open.svg" width="18"/></a></td><td>Currently studying the <a href="docs/grado-tig-upm-curriculum-en.pdf"><b>Bachelor in Geospatial Information Technologies Engineering (TIG)</b></a> at Universidad Politécnica de Madrid (UPM)</td></tr>
-<tr><td><a><img src="assets/icons/graduation-cap.svg" width="18"/></a></td><td><a href="docs/titulo-tecnico-superior-daw.pdf"><b>Higher Technical Diploma in Web Application Development (DAW)</b></a> &nbsp;—&nbsp; completed</td></tr>
-<tr><td><a><img src="assets/icons/briefcase.svg" width="18"/></a></td><td>Currently working with <b>C# / .NET (WPF · MVVM)</b>, <b>Vue / Nuxt</b> and <b>Angular</b></td></tr>
-<tr><td><a><img src="assets/icons/clapperboard.svg" width="18"/></a></td><td>Outside of code: 3D modelling, animation and video editing</td></tr>
+<tr><td><picture><img src="assets/icons/book-open.svg" width="18"/></picture></td><td>Currently studying the <a href="docs/grado-tig-upm-curriculum-en.pdf"><b>Bachelor in Geospatial Information Technologies Engineering (TIG)</b></a> at Universidad Politécnica de Madrid (UPM)</td></tr>
+<tr><td><picture><img src="assets/icons/graduation-cap.svg" width="18"/></picture></td><td><a href="docs/titulo-tecnico-superior-daw.pdf"><b>Higher Technical Diploma in Web Application Development (DAW)</b></a> &nbsp;—&nbsp; completed</td></tr>
+<tr><td><picture><img src="assets/icons/briefcase.svg" width="18"/></picture></td><td>Currently working with <b>C# / .NET (WPF · MVVM)</b>, <b>Vue / Nuxt</b> and <b>Angular</b></td></tr>
+<tr><td><picture><img src="assets/icons/clapperboard.svg" width="18"/></picture></td><td>Outside of code: 3D modelling, animation and video editing</td></tr>
 </table>
 
-<p align="center"><a><img src="assets/divider.svg" width="100%"/></a></p>
-<h2><a><img src="assets/icons/code.svg" width="24" align="top"/></a>&nbsp; Tech Stack</h2>
+<p align="center"><picture><img src="assets/divider.svg" width="100%"/></picture></p>
+<h2><picture><img src="assets/icons/code.svg" width="24" align="top"/></picture>&nbsp; Tech Stack</h2>
 
 <table>
 <tr><td width="170"><b>Languages</b></td><td>
@@ -67,14 +67,14 @@
 </td></tr>
 </table>
 
-<p align="center"><a><img src="assets/divider.svg" width="100%"/></a></p>
-<h2><a><img src="assets/icons/globe.svg" width="24" align="top"/></a>&nbsp; Languages</h2>
+<p align="center"><picture><img src="assets/divider.svg" width="100%"/></picture></p>
+<h2><picture><img src="assets/icons/globe.svg" width="24" align="top"/></picture>&nbsp; Languages</h2>
 
 <table>
 <tr><th align="left">Language</th><th align="left">Level</th></tr>
-<tr><td>Spanish</td><td><a><img src="https://img.shields.io/badge/Native-fabd2f?style=flat-square"/></a></td></tr>
-<tr><td>English</td><td><a><img src="https://img.shields.io/badge/C1-b8bb26?style=flat-square"/></a></td></tr>
-<tr><td>German</td><td><a><img src="https://img.shields.io/badge/A1-83a598?style=flat-square"/></a></td></tr>
+<tr><td>Spanish</td><td><picture><img src="https://img.shields.io/badge/Native-fabd2f?style=flat-square"/></picture></td></tr>
+<tr><td>English</td><td><picture><img src="https://img.shields.io/badge/C1-b8bb26?style=flat-square"/></picture></td></tr>
+<tr><td>German</td><td><picture><img src="https://img.shields.io/badge/A1-83a598?style=flat-square"/></picture></td></tr>
 </table>
 
-<p align="center"><a><img src="assets/divider.svg" width="100%"/></a></p>
+<p align="center"><picture><img src="assets/divider.svg" width="100%"/></picture></p>
