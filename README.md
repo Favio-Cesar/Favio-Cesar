@@ -1,29 +1,81 @@
-<div align="center">
+<a href="https://github.com/Favio-Cesar"><img src="assets/header.svg" width="100%" alt="Favio César: Digital Developer"/></a>
 
-<h1>Favio César</h1>
+<p align="center">
+<i>I'm an indie developer and amateur designer, building my version of the digital world one step at a time.</i><br/>
+<sub>Soy un desarrollador independiente y diseñador amateur, construyendo mi versión del mundo digital paso a paso.</sub>
+</p>
 
-<b>Digital Developer &nbsp;·&nbsp; Web &nbsp;·&nbsp; Apps &nbsp;·&nbsp; Design &nbsp;·&nbsp; 3D &nbsp;·&nbsp; Game Dev</b>
+<p align="center"><a href="#readme"><img src="assets/divider.svg" width="100%"/></a></p>
 
-<br/><br/>
-
-<i>I'm an indie developer and amateur designer, building my version of the digital world one step at a time.</i>
-<br/>
-<i>Soy un desarrollador independiente y diseñador amateur, construyendo mi versión del mundo digital paso a paso.</i>
-
-</div>
-
-<p align="center"><a href="#favio-césar"><img src="assets/divider.svg" width="100%"/></a></p>
-<h2><a href="#about-me"><img src="assets/icons/user.svg" width="24" align="top"/></a>&nbsp; About me</h2>
+<h2><a href="#about-me"><img src="assets/icons/user.svg" width="26" align="top"/></a>&nbsp; About me</h2>
 
 <table>
-<tr><td><a href="#about-me"><img src="assets/icons/book-open.svg" width="18"/></a></td><td>Currently studying the <a href="docs/grado-tig-upm-curriculum-en.pdf"><b>Bachelor in Geospatial Information Technologies Engineering (TIG)</b></a> at Universidad Politécnica de Madrid (UPM)</td></tr>
-<tr><td><a href="#about-me"><img src="assets/icons/graduation-cap.svg" width="18"/></a></td><td><a href="docs/titulo-tecnico-superior-daw.pdf"><b>Higher Technical Diploma in Web Application Development (DAW)</b></a> &nbsp;—&nbsp; completed</td></tr>
-<tr><td><a href="#about-me"><img src="assets/icons/briefcase.svg" width="18"/></a></td><td>Currently working with <b>C# / .NET (WPF · MVVM)</b>, <b>Vue / Nuxt</b> and <b>Angular</b></td></tr>
-<tr><td><a href="#about-me"><img src="assets/icons/clapperboard.svg" width="18"/></a></td><td>Outside of code: 3D modelling, animation and video editing</td></tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="#about-me"><img src="assets/icons/briefcase.svg" width="20" align="top"/></a>&nbsp; Working with</h3>
+<p><a href="https://learn.microsoft.com/dotnet/csharp/"><img src="assets/stack/cs.svg" width="34" alt="C#" title="C#"/></a> <a href="https://learn.microsoft.com/dotnet/desktop/wpf/"><img src="assets/stack/dotnet.svg" width="34" alt=".NET / WPF" title=".NET / WPF"/></a> <a href="https://vuejs.org"><img src="assets/stack/vue.svg" width="34" alt="Vue" title="Vue"/></a> <a href="https://nuxt.com"><img src="assets/stack/nuxt.svg" width="34" alt="Nuxt" title="Nuxt"/></a> <a href="https://angular.dev"><img src="assets/stack/angular.svg" width="34" alt="Angular" title="Angular"/></a></p>
+<sub>C# / .NET desktop apps (WPF · MVVM) and Vue, Nuxt and Angular front-ends.</sub>
+</td>
+<td width="50%" valign="top">
+<h3><a href="#about-me"><img src="assets/icons/clapperboard.svg" width="20" align="top"/></a>&nbsp; Outside of code</h3>
+<p><a href="https://www.blender.org"><img src="assets/stack/blender.svg" width="34" alt="Blender" title="Blender"/></a> <a href="https://www.adobe.com/products/aftereffects.html"><img src="assets/stack/aftereffects.svg" width="34" alt="After Effects" title="After Effects"/></a> <a href="https://godotengine.org"><img src="assets/stack/godot.svg" width="34" alt="Godot" title="Godot"/></a> <a href="https://www.image-line.com"><img src="assets/stack/flstudio.svg" width="34" alt="FL Studio" title="FL Studio"/></a></p>
+<sub>3D modelling, animation, video editing and music.</sub>
+</td>
+</tr>
 </table>
 
-<p align="center"><a href="#favio-césar"><img src="assets/divider.svg" width="100%"/></a></p>
-<h2><a href="#tech-stack"><img src="assets/icons/code.svg" width="24" align="top"/></a>&nbsp; Tech Stack</h2>
+<p align="center"><a href="#readme"><img src="assets/divider.svg" width="100%"/></a></p>
+
+<h2><a href="#education"><img src="assets/icons/graduation-cap.svg" width="26" align="top"/></a>&nbsp; Education</h2>
+
+<table>
+<tr><th align="left">Programme</th><th align="left">Institution</th><th align="center">Status</th></tr>
+<tr>
+<td><a href="docs/grado-tig-upm-curriculum-en.pdf"><b>Bachelor in Geospatial Information Technologies Engineering</b></a><br/><sub>TIG · official curriculum (PDF)</sub></td>
+<td>Universidad Politécnica de Madrid</td>
+<td align="center"><a href="#education"><img src="assets/badges/in-progress.svg" height="22"/></a></td>
+</tr>
+<tr>
+<td><a href="docs/titulo-tecnico-superior-daw.pdf"><b>Higher Technical Diploma in Web Application Development</b></a><br/><sub>DAW · official qualification (PDF)</sub></td>
+<td>IES María de Zayas y Sotomayor</td>
+<td align="center"><a href="#education"><img src="assets/badges/completed.svg" height="22"/></a></td>
+</tr>
+</table>
+
+<p align="center"><a href="#readme"><img src="assets/divider.svg" width="100%"/></a></p>
+
+<h2><a href="#featured-projects"><img src="assets/icons/folder-git-2.svg" width="26" align="top"/></a>&nbsp; Featured Projects</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Favio-Cesar/prueba-tecnica">Midutch</a> &nbsp;<a href="https://prueba-tecnica-eosin.vercel.app"><img src="assets/badges/live-demo.svg" height="20" align="top"/></a></h3>
+<p>Twitch-style streaming site: live stream list, channel pages and real-time chat over the Twitch API and WebSockets.</p>
+<p><a href="https://nuxt.com"><img src="assets/stack/nuxt.svg" width="26" alt="Nuxt" title="Nuxt"/></a> <a href="https://vuejs.org"><img src="assets/stack/vue.svg" width="26" alt="Vue" title="Vue"/></a> <a href="https://www.typescriptlang.org"><img src="assets/stack/ts.svg" width="26" alt="TypeScript" title="TypeScript"/></a> <a href="https://pinia.vuejs.org"><img src="assets/stack/pinia.svg" width="26" alt="Pinia" title="Pinia"/></a> <a href="https://www.sqlite.org"><img src="assets/stack/sqlite.svg" width="26" alt="SQLite" title="SQLite"/></a> <a href="https://sass-lang.com"><img src="assets/stack/sass.svg" width="26" alt="Sass" title="Sass"/></a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Favio-Cesar/angular-shop-test">Shomu</a></h3>
+<p>Tech shop with product catalogue, carousel and a mock REST backend.</p>
+<p><a href="https://angular.dev"><img src="assets/stack/angular.svg" width="26" alt="Angular" title="Angular"/></a> <a href="https://www.typescriptlang.org"><img src="assets/stack/ts.svg" width="26" alt="TypeScript" title="TypeScript"/></a> <a href="https://rxjs.dev"><img src="assets/stack/rxjs.svg" width="26" alt="RxJS" title="RxJS"/></a> <a href="https://sass-lang.com"><img src="assets/stack/sass.svg" width="26" alt="Sass" title="Sass"/></a> <a href="https://jasmine.github.io"><img src="assets/stack/jasmine.svg" width="26" alt="Jasmine" title="Jasmine"/></a> <a href="https://karma-runner.github.io"><img src="assets/stack/karma.svg" width="26" alt="Karma" title="Karma"/></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Favio-Cesar/JSSA">JS Script Analyzer</a></h3>
+<p>Scans any URL and reports the external JavaScript libraries, frameworks and tools the page loads.</p>
+<p><a href="https://remix.run"><img src="assets/stack/remix.svg" width="26" alt="Remix" title="Remix"/></a> <a href="https://react.dev"><img src="assets/stack/react.svg" width="26" alt="React" title="React"/></a> <a href="https://www.typescriptlang.org"><img src="assets/stack/ts.svg" width="26" alt="TypeScript" title="TypeScript"/></a> <a href="https://tailwindcss.com"><img src="assets/stack/tailwind.svg" width="26" alt="Tailwind CSS" title="Tailwind CSS"/></a> <a href="https://playwright.dev"><img src="assets/stack/playwright.svg" width="26" alt="Playwright" title="Playwright"/></a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Favio-Cesar/wpf-csharp-mvvm">WPF MVVM</a></h3>
+<p>Desktop application example in C# following the MVVM pattern with WPF.</p>
+<p><a href="https://learn.microsoft.com/dotnet/csharp/"><img src="assets/stack/cs.svg" width="26" alt="C#" title="C#"/></a> <a href="https://learn.microsoft.com/dotnet/desktop/wpf/"><img src="assets/stack/dotnet.svg" width="26" alt=".NET / WPF" title=".NET / WPF"/></a> <a href="https://visualstudio.microsoft.com"><img src="assets/stack/visualstudio.svg" width="26" alt="Visual Studio" title="Visual Studio"/></a></p>
+</td>
+</tr>
+</table>
+
+<p align="center"><a href="#readme"><img src="assets/divider.svg" width="100%"/></a></p>
+
+<h2><a href="#tech-stack"><img src="assets/icons/code.svg" width="26" align="top"/></a>&nbsp; Tech Stack</h2>
 
 <table>
 <tr><td width="170"><b>Languages</b></td><td>
@@ -126,14 +178,21 @@
 </td></tr>
 </table>
 
-<p align="center"><a href="#favio-césar"><img src="assets/divider.svg" width="100%"/></a></p>
-<h2><a href="#languages"><img src="assets/icons/globe.svg" width="24" align="top"/></a>&nbsp; Languages</h2>
+<p align="center"><a href="#readme"><img src="assets/divider.svg" width="100%"/></a></p>
+
+<h2><a href="#languages"><img src="assets/icons/languages.svg" width="26" align="top"/></a>&nbsp; Languages</h2>
 
 <table>
-<tr><th align="left">Language</th><th align="left">Level</th></tr>
-<tr><td>Spanish</td><td><a href="https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions"><img src="https://img.shields.io/badge/Native-fabd2f?style=flat-square"/></a></td></tr>
-<tr><td>English</td><td><a href="https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions"><img src="https://img.shields.io/badge/C1-b8bb26?style=flat-square"/></a></td></tr>
-<tr><td>German</td><td><a href="https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions"><img src="https://img.shields.io/badge/A1-83a598?style=flat-square"/></a></td></tr>
+<tr>
+<th width="33%"><a href="https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions"><img src="assets/flags/es.svg" width="48"/></a><br/>Spanish</th>
+<th width="33%"><a href="https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions"><img src="assets/flags/gb.svg" width="48"/></a><br/>English</th>
+<th width="33%"><a href="https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions"><img src="assets/flags/de.svg" width="48"/></a><br/>German</th>
+</tr>
+<tr>
+<td align="center"><a href="https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions"><img src="assets/levels/native.svg" width="170"/></a></td>
+<td align="center"><a href="https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions"><img src="assets/levels/c1.svg" width="170"/></a></td>
+<td align="center"><a href="https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions"><img src="assets/levels/a1.svg" width="170"/></a></td>
+</tr>
 </table>
 
-<p align="center"><a href="#favio-césar"><img src="assets/divider.svg" width="100%"/></a></p>
+<p align="center"><a href="#readme"><img src="assets/footer.svg" width="100%"/></a></p>
